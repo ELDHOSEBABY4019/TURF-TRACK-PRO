@@ -1,0 +1,242 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="customer.master.cs" Inherits="turfbookingproject.customer.customer" %>
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <!-- Favicon icon -->
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon.png">
+    <title>TurfTrackPro</title>
+    <!-- Custom CSS -->
+    <link href="assets/libs/flot/css/float-chart.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="dist/css/style.min.css" rel="stylesheet">
+    <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+    <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+    <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+<![endif]-->
+
+
+
+
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+    
+    <meta content="" name="description">
+    <meta content="" name="keywords">
+
+    <!-- Favicons -->
+    <link href="homepage/assets/img/favicon.png" rel="icon">
+    <link href="homepage/assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+
+    <!-- Vendor CSS Files -->
+    <link href="homepage/assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="homepage/assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="homepage/assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="homepage/assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+    <link href="homepage/assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+    <link href="homepage/assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+    <!-- Template Main CSS File -->
+    <link href="homepage/assets/css/style.css" rel="stylesheet">
+
+    <!-- =======================================================
+  * Template Name: Day
+  * Updated: Aug 17 2023 with Bootstrap v5.3.1
+  * Template URL: https://bootstrapmade.com/day-multipurpose-html-template-for-free/
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <!-- ============================================================== -->
+    <!-- Preloader - style you can find in spinners.css -->
+    <!-- ============================================================== -->
+    <%--<div class="preloader">
+        <div class="lds-ripple">
+            <div class="lds-pos"></div>
+            <div class="lds-pos"></div>
+        </div>
+    </div>--%>
+    <!-- ============================================================== -->
+    <!-- Main wrapper - style you can find in pages.scss -->
+    <!-- ============================================================== -->
+    <div id="main-wrapper">
+        <header class="topbar" data-navbarbg="skin5">
+            <header id="header" class="d-flex align-items-center">
+                <div class="container d-flex align-items-center justify-content-between">
+
+                    <h1 class="logo"><a href="index.html"><img src="homepage/assets/img/logomake.jpg" height="100"></a></h1>
+                    <!-- Uncomment below if you prefer to use an image logo -->
+                    <!-- <a href="index.html" class="logo"><img src="assets/img/logo.png" alt="" class="img-fluid"></a>-->
+
+                    <nav id="navbar" class="navbar">
+                        <ul>
+                            <li><a class="nav-link scrollto" href="home.aspx">Home</a></li>
+                            <li><a class="nav-link scrollto" href="selectdistrict.aspx">Book Now</a></li>
+                            <li><a class="nav-link scrollto" href="bookinghistory.aspx">View Bookings</a></li>
+                            <li><a class="nav-link scrollto" href="cancelbooking.aspx">Cancel Bookings</a></li>
+                            <li><a class="nav-link scrollto" href="feedback1.aspx">Feedback</a></li>
+                            <li class="dropdown"><a href="#"><span>My Profile</span> <i class="bi bi-chevron-down"></i></a>
+                                <ul>
+                                    
+                                    <li><a href="profileviewingpage.aspx">View Profile</a></li>
+                                    <li><a href="changepassword.aspx">Change Password</a></li>
+                                    <li><a href="customerlogin.aspx">Logout</a></li>
+                                </ul>
+                            </li>
+
+
+
+                        </ul>
+                        <i class="bi bi-list mobile-nav-toggle"></i>
+                    </nav>
+                    <!-- .navbar -->
+
+                </div>
+            </header>
+
+
+
+        </header>
+        <!-- ============================================================== -->
+        <!-- End Topbar header -->
+
+        <form id="form1" runat="server">
+            <div>
+                <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                </asp:ContentPlaceHolder>
+            </div>
+        </form>
+
+
+    </div>
+
+
+    <footer id="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="row">
+
+                    <div class="col-lg-4 col-md-6">
+                        <div class="footer-info">
+                            <h3>Turf Track Pro</h3>
+                            <p>
+                                Edapally
+                                <br>
+                                NH 47 Road,Ernakulam,Kerala,India<br>
+                                <br>
+                                <strong>Phone:</strong> +91 7510527030<br>
+                                <strong>Email:</strong> turftrackpro@gmail.com<br>
+                            </p>
+                            <div class="social-links mt-3">
+                                <a href="#" class="twitter"><i class="bx bxl-twitter"></i></a>
+                                <a href="#" class="facebook"><i class="bx bxl-facebook"></i></a>
+                                <a href="https://www.instagram.com/p_s_y_c_h_o_on_the_shadow/?next=%2F&hl=en" class="instagram"><i class="bx bxl-instagram"></i></a>
+                                <a href="#" class="google-plus"><i class="bx bxl-skype"></i></a>
+                                <a href="#" class="linkedin"><i class="bx bxl-linkedin"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-2 col-md-6 footer-links">
+                        <h4>Useful Links</h4>
+                        <ul>
+                            <li><i class="bx bx-chevron-right"></i><a href="#">Home</a></li>
+                            <li><i class="bx bx-chevron-right"></i><a href="#">About us</a></li>
+                            <li><i class="bx bx-chevron-right"></i><a href="#">Services</a></li>
+                            <li><i class="bx bx-chevron-right"></i><a href="#">Terms of service</a></li>
+                            <li><i class="bx bx-chevron-right"></i><a href="#">Privacy policy</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-2 col-md-6 footer-links">
+                    </div>
+
+                    <div class="col-lg-2 col-md-6 footer-links">
+                        <h4>Our Services</h4>
+                        <ul>
+                            <li><i class="bx bx-chevron-right"></i><a href="#">Turf Booking</a></li>
+                            <li><i class="bx bx-chevron-right"></i><a href="#">Online Reservation</a></li>
+                            <li><i class="bx bx-chevron-right"></i><a href="#">Availability</a></li>
+                            <li><i class="bx bx-chevron-right"></i><a href="#">User Accounts</a></li>
+                            <li><i class="bx bx-chevron-right"></i><a href="#">Payment Processing</a></li>
+                        </ul>
+                    </div>
+                    <%--<div class="col-lg-4 col-md-6 footer-newsletter">
+            <h4>Our Newsletter</h4>
+            <p>Tamen quem nulla quae legam multos aute sint culpa legam noster magna</p>
+            <form action="" method="post">
+              <input type="email" name="email"><input type="submit" value="Subscribe">
+            </form>
+
+          </div>--%>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="copyright">
+                &copy; Copyright <strong><span>Day</span></strong>. All Rights Reserved
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- All Jquery -->
+    <!-- ============================================================== -->
+    <script src="assets/libs/jquery/dist/jquery.min.js"></script>
+    <!-- Bootstrap tether Core JavaScript -->
+    <script src="assets/libs/popper.js/dist/umd/popper.min.js"></script>
+    <script src="assets/libs/bootstrap/dist/js/bootstrap.min.js"></script>
+    <script src="assets/libs/perfect-scrollbar/dist/perfect-scrollbar.jquery.min.js"></script>
+    <script src="assets/extra-libs/sparkline/sparkline.js"></script>
+    <!--Wave Effects -->
+    <script src="dist/js/waves.js"></script>
+    <!--Menu sidebar -->
+    <script src="dist/js/sidebarmenu.js"></script>
+    <!--Custom JavaScript -->
+    <script src="dist/js/custom.min.js"></script>
+    <!--This page JavaScript -->
+    <!-- <script src="dist/js/pages/dashboards/dashboard1.js"></script> -->
+    <!-- Charts js Files -->
+    <script src="assets/libs/flot/excanvas.js"></script>
+    <script src="assets/libs/flot/jquery.flot.js"></script>
+    <script src="assets/libs/flot/jquery.flot.pie.js"></script>
+    <script src="assets/libs/flot/jquery.flot.time.js"></script>
+    <script src="assets/libs/flot/jquery.flot.stack.js"></script>
+    <script src="assets/libs/flot/jquery.flot.crosshair.js"></script>
+    <script src="assets/libs/flot.tooltip/js/jquery.flot.tooltip.min.js"></script>
+    <script src="dist/js/pages/chart/chart-page-init.js"></script>
+
+
+
+    <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+    <div id="preloader"></div>
+
+    <!-- Vendor JS Files -->
+    <script src="homepage/assets/vendor/aos/aos.js"></script>
+    <script src="homepage/assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="homepage/assets/vendor/glightbox/js/glightbox.min.js"></script>
+    <script src="homepage/assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+    <script src="homepage/assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="homepage/assets/vendor/php-email-form/validate.js"></script>
+
+    <!-- Template Main JS File -->
+    <script src="homepage/assets/js/main.js"></script>
+</body>
+</html>
